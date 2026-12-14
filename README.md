@@ -1718,6 +1718,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 
 - [Seterra](https://www.seterra.com) — Free geography map quizzes with 400+ games on countries, capitals, flags, rivers and anatomy, on web and mobile. **Free.**
 - [JeopardyLabs](https://www.jeopardylabs.com) — Build and play Jeopardy-style quiz games online for free with no registration, from millions of shared templates. **Free.**
+- [RhythmDictation](https://rhythmdictation.com/) - Browser rhythm-dictation trainer: listen to two-bar 4/4 rhythms, notate them on paper and check the solution, with a metronome, interval and piano tools on the same site. **Limited free · quarter-note dictations work without an account; harder levels need the paid Maestro plan.**
 - [TheoremOS Lean 4 practice](https://app.theoremos.top/practice.html?lang=en) — Compare two proofs about adding zero and replay how Lean checks a repair. **Free · saved replay · no account or API key required.**
 - [Jingxuan Fuye — Side-Project Direction Check](https://jingxuan-fuye.pages.dev/tools/sidehustle-check/) — Five-question quiz that maps your time, budget, skills and customer access to three side-project directions with linked case notes. **Free · no login · Simplified Chinese · rule-based, not an earnings test · the site records usage events and some linked case posts sit in a paid community.**
 
