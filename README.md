@@ -964,6 +964,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 <!-- verified: 2026-10-16 -->
 
 - [Obsidian](https://obsidian.md/) — Local Markdown knowledge base with backlinks, canvas and a huge plugin ecosystem. **Free for personal use · Local/offline · not open source; commercial use needs a paid licence.**
+- [ReMynd](https://remyndai.com/) — macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support. **Freemium · macOS**
 - [Joplin](https://github.com/laurent22/joplin) — Open-source Markdown notes with end-to-end encryption and sync via Dropbox, OneDrive or WebDAV. **Open source · syncing needs your own cloud storage.**
 - [Standard Notes](https://standardnotes.com/) — Encrypted, cross-platform notes app focused on plain text and long-term readability. **Free tier · extended editors and themes need a paid plan.**
 - [Logseq](https://github.com/logseq/logseq) — Outliner that stores notes as local Markdown or Org files and builds a linked knowledge graph. **Open source · Local/offline.**
